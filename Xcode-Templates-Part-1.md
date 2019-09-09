@@ -1,10 +1,6 @@
-**Xcode Templates Part 1**
+A while ago..  like year and half or more ago, I decided to make some Xcode templates to Use with Tumult Hype to create an easy way to bundle the Hype Exported Html into an Xcode Project and run it via WKWebView
 
-A while ago..  like year and half or more ago, I decided to make some Xcode templates.  
-
-These template would be so I (you) can just open Xcode and select a build template for a Hype Project  export to be dropped in to build and run. kind of like plug and play.
-
-I always meant to post them up here but kept putting it aside for other things, you know how it is..
+These template would be so I (you) can just open Xcode and select a build template for a Hype Project export to be dropped in to build and run. kind of like plug and play.
 
 ---
 
